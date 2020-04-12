@@ -1,14 +1,14 @@
 **Group 3.4's VMs**
 
-fw1 - 10.0.0.1 - pfSense Firewall
+fw1 - (LAN) 172.16.1.2 (WAN) 10.0.17.34 - pfSense Firewall
 
-dc1 - 10.0.0.5 - Server Core Domain Controller
+dc1 - 172.16.1.12 - Server Core Domain Controller
 
-dc2 - 10.0.0.6 - Server Core Domain Controller (Redundant)
+dc2 - 172.16.1.13 - Server Core Domain Controller (Redundant)
 
-ws1 - 10.0.0.10 (temporary) - Windows Workstation
+ws1 - 172.16.1.20 (temporary) - Windows Workstation
 
-ws2 - 10.0.0.11 (temporary) - Windows Workstation
+ws2 - 172.16.1.21 (temporary) - Windows Workstation
 
 **Config Order**
 
