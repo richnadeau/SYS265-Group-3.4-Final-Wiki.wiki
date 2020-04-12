@@ -12,7 +12,7 @@ ws2 - 172.16.1.21 (temporary) - Windows Workstation
 
 **Config Order**
 
-fw1
+[fw1](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/FW1-Setup)
 
 dc1 & dc2
 
