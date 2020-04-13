@@ -6,9 +6,9 @@ dc1 - 172.16.1.12 - Server Core Domain Controller
 
 dc2 - 172.16.1.13 - Server Core Domain Controller (Redundant)
 
-ws1 - 172.16.1.20 (temporary) - Windows Workstation
+ws1 - 172.16.1.80 (temporary) - Windows Workstation
 
-ws2 - 172.16.1.21 (temporary) - Windows Workstation
+ws2 - 172.16.1.81 (temporary) - Windows Workstation
 
 **Config Order**
 
