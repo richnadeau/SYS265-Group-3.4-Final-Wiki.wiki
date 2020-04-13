@@ -6,3 +6,4 @@ On either of the workstations, we can finish configuring fw1 by going into chrom
 
 We will now be able to add these workstations to the domain (NOTE: Change workstations names before joining domain)
 
+To join the domain, right-click on the Windows logo and click "System". Now you can choose the "Join a Domain" button, and enter the name of the domain you want to join. For us, enter "sys.local" and join with the Administrator credentials. Make sure to restart after the successful joining!
