@@ -8,3 +8,4 @@ After booting up dc1, you will need to change administrator password in order to
 
 Say yes to the prompt and your server will be restarted after these are installed.
 
+For dc2, do the follow the same steps up until installing a forrest. We are going to make the process easier through installing the ADDSForest through the GUI. To do this, add dc2 to domain. Join the domain by going into sconfig and selecting Join to a Domain. Change the DNS in Network Settings to dc1 (172.16.1.12). With dc2 being added to the domain, you should now be able to see your server in mgmt01.
