@@ -6,6 +6,10 @@ After booting up dc1, you will need to change administrator password in order to
 
 #Install-ADDSForest -DomainName sys.local
 
-Say yes to the prompt and your server will be restarted after these are installed.
+Say yes to the prompt and your server will be restarted after these are installed. After doing this go to mgmt1 and set that up so we can add some domain users and domain admins onto our domain (Go to mgmt1 setup for steps on how to do that).
 
-For dc2, do the follow the same steps up until installing a forrest. We are going to make the process easier through installing the ADDSForest through the GUI. To do this, add dc2 to domain. Join the domain by going into sconfig and selecting Join to a Domain. Change the DNS in Network Settings to dc1 (172.16.1.12). With dc2 being added to the domain, you should now be able to see your server in mgmt01.
+For dc2, do the follow the same steps up except for the DNS being 172.16.1.12 and IP being 172.16.1.13 until installing a forest. After Installing Windows Feature AD-Domain-Services, run this command to make it redundant to the primary one.
+
+#Install-ADDSDomainController -DomainName "sys.local" -credential $(get-credential)
+
+A window will pop up where you will insert creds of domain admin on sys.local domain like "sys\rich.nadeau-adm" for example. It will ask for SafeModeAdministratorPassword which is Admin password for dc2, then Press Y for yes and it should install and sychronize the Domain Controller to the main one meaning that they are now redundant to each other.
