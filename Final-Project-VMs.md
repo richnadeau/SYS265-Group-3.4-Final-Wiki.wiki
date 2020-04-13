@@ -10,10 +10,14 @@ w1 - 172.16.1.80 (temporary) - Windows Workstation
 
 w2 - 172.16.1.81 (temporary) - Windows Workstation
 
+mgmt1 - 172.16.1.21 - Windows Server
+
 **Config Order**
 
 [fw1](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/FW1-Setup)
 
 [dc1 & dc2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/dc1-&-dc2-setup)
+
+[mgmt1](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/mgmt01-Setup)
 
 [w1 & w2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/w1-&-w2-Setup)
