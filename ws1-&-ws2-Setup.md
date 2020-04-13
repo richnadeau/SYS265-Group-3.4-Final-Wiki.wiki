@@ -1,5 +1,0 @@
-First, change the network adapter to LAN on both ws VMs on VSphere.
-
-When Powered on keep going through prompts and skip network setting for now. To temporarily setup the network before we steup DHCP later on, right click the network symbol on the bottom right of the screen and Open Network and Sharing Center. From there you will click on Ethernet0 2 next to connections, in the new window open properties, then double-click "Internet Protocol Version 4 Properties. Set it up to be static address with IP being 172.16.1.80, subnet being 255.255.255.0, and default gateway being 172.16.1.2. The DNS will be 172.16.1.2 also. Do the same for ws2 but the IP will be 172.16.1.81 for now.
-
-On either of the workstations, we can finish configuring fw1 by going into chrome and typing in 172.16.1.2 into the URL space.
