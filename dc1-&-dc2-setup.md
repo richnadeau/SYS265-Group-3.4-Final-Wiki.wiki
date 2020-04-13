@@ -6,4 +6,5 @@ After booting up dc1, you will need to change administrator password in order to
 
 #Install-ADDSForest -DomainName sys.local
 
-Say yes to the prompt and your server will be restarted after these are installed
+Say yes to the prompt and your server will be restarted after these are installed.
+
