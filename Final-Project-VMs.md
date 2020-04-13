@@ -6,9 +6,9 @@ dc1 - 172.16.1.12 - Server Core Domain Controller
 
 dc2 - 172.16.1.13 - Server Core Domain Controller (Redundant)
 
-ws1 - 172.16.1.80 (temporary) - Windows Workstation
+w1 - 172.16.1.80 (temporary) - Windows Workstation
 
-ws2 - 172.16.1.81 (temporary) - Windows Workstation
+w2 - 172.16.1.81 (temporary) - Windows Workstation
 
 **Config Order**
 
@@ -16,4 +16,4 @@ ws2 - 172.16.1.81 (temporary) - Windows Workstation
 
 [dc1 & dc2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/dc1-&-dc2-setup)
 
-ws1 & ws2
+[w1 & w2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/w1-&-w2-Setup)
