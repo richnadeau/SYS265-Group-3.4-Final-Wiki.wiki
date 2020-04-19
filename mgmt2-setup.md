@@ -6,6 +6,8 @@ To configure network on mgmt2 go and edit config file /etc/netplan/50-cloud-init
 
 [50-cloud-init.yaml](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/50-cloud-init.yaml)
 
+#sudo netplan apply
+
 Then, let's change the hostname to mgmt2-sys
 
 #hostnamectl set-hostname mgmt2-sys
