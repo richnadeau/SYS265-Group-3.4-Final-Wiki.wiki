@@ -15,3 +15,15 @@ Then, let's change the hostname to mgmt2-sys
 #sudo vi /etc/cloud/cloud.cfg
 
 [cloud.cfg](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/cloud.cfg)
+
+Getting ansible installed
+
+#sudo apt-add-repository ppa:ansible/ansible
+
+#sudo apt-get update
+
+#sudo apt-get install sshpass ansible -y
+
+#sudo apt-get install python-pip python-setuptools -y
+
+#sudo pip install wheel pywinrm pywinrm[kerberos]
