@@ -6,9 +6,9 @@ dc1 - 172.16.1.12 - Server Core Domain Controller
 
 dc2 - 172.16.1.13 - Server Core Domain Controller (Redundant)
 
-w1 - 172.16.1.80 (temporary) - Windows Workstation
+w1 - 172.16.1.100 (dhcp1 assigned IP) - Windows Workstation
 
-w2 - 172.16.1.81 (temporary) - Windows Workstation
+w2 - 172.16.1.126 (dhcp2 addigned IP) - Windows Workstation
 
 mgmt1 - 172.16.1.21 - Windows Server
 
