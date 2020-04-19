@@ -16,6 +16,8 @@ dhcp1 - 172.16.1.3 - CentOS Server
 
 dhcp2 - 172.16.1.4 - CentOS Server
 
+mgmt2 - 172.16.1.22 - Ubuntu Server
+
 **Config Order**
 
 [fw1](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/FW1-Setup)
@@ -27,3 +29,5 @@ dhcp2 - 172.16.1.4 - CentOS Server
 [w1 & w2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/w1-&-w2-Setup)
 
 [dhcp1 & dhcp2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/dhcp1-&-dhcp2-setup-(milestone-2))
+
+[mgmt2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/mgmt2-setup)
