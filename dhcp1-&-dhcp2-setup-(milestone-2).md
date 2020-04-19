@@ -18,3 +18,6 @@ Now you can logout as root and use dhcpadmin instead. Next, Install dhcp with  y
 
 #sudo vi /etc/dhcp/dhcpd.conf
 
+[dhcp1 config file](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/dhcp/dhcpd1.conf)
+
+
