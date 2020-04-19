@@ -16,6 +16,12 @@ Then, let's change the hostname to mgmt2-sys
 
 [cloud.cfg](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/cloud.cfg)
 
+Creating Deployer
+
+#adduser deployer
+
+#sudo usermod sudo deployer
+
 Getting ansible installed
 
 #sudo apt-add-repository ppa:ansible/ansible
