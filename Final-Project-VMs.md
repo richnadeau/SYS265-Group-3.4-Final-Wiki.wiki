@@ -26,4 +26,4 @@ dhcp2 - 172.16.1.4 - CentOS Server
 
 [w1 & w2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/w1-&-w2-Setup)
 
-[dhcp1 & dhcp2]
+[dhcp1 & dhcp2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/dhcp1-&-dhcp2-setup-(milestone-2))
