@@ -20,4 +20,10 @@ Now you can logout as root and use dhcpadmin instead. Next, Install dhcp with  y
 
 [dhcp1 config file](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/dhcp/dhcpd1.conf)
 
+After configuring dhcp, start and enable the service on the server and test on w1 or w2 to make sure it is working.
 
+#systemctl start dhcpd
+
+#systemctl enable dhcpd
+
+You will be all set after that!
