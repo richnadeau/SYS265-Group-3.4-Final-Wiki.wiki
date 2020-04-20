@@ -33,3 +33,5 @@ Getting ansible installed
 #sudo apt-get install python-pip python-setuptools -y
 
 #sudo pip install wheel pywinrm pywinrm[kerberos]
+
+** Make sure you add deployer users on all linux machines in your system *
