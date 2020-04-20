@@ -34,4 +34,4 @@ Getting ansible installed
 
 #sudo pip install wheel pywinrm pywinrm[kerberos]
 
-** Make sure you add deployer users on all linux machines in your system *
+* Make sure you add deployer users on all linux machines in your system *
