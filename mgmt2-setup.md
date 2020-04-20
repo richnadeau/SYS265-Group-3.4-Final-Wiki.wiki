@@ -40,5 +40,7 @@ Add public key to deployer accounts
 * Ansible controller can't access other machines if there is no ssh key, so we have to share mgmt2's public key in order for it to work.
 
 On mgmt2-sys:
+
 #ssh-keygen -t rsa
+
 #ssh-copy-id deployer@X-sys (fill in X with machines you need to share key with)
