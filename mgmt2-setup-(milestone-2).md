@@ -44,3 +44,9 @@ On mgmt2-sys:
 #ssh-keygen -t rsa
 
 #ssh-copy-id deployer@X-sys (fill in X with machines you need to share key with)
+
+For Ansible to work on windows, we can download and run a script on each of our windows devices to ensure that it will work on it. On powershell on you target windows server, run these following commands.
+
+#wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
+
+Use administrator powershell to run the script then your windows server should be all set for Ansible.
