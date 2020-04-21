@@ -18,6 +18,8 @@ dhcp2 - 172.16.1.4 - CentOS Server
 
 mgmt2 - 172.16.1.22 - Ubuntu Server
 
+util - 172.16.1.20 - CentOS Server
+
 **Config Order**
 
 [fw1](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/FW1-Setup)
