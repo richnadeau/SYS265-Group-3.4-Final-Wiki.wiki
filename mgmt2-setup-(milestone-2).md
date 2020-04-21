@@ -50,3 +50,5 @@ For Ansible to work on windows, we can download and run a script on each of our 
 #wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
 
 Use administrator powershell to run the script then your windows server should be all set for Ansible.
+
+Here is the [inventory.txt](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/inventory.txt)
