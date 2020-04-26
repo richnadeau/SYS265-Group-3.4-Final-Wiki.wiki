@@ -20,6 +20,10 @@ mgmt2 - 172.16.1.22 - Ubuntu Server
 
 util - 172.16.1.20 - CentOS Server
 
+dfs1 - 172.16.1.10 - Windows Server Core
+
+dfs2 - 172.16.1.11 - Windows Server Core
+
 **Config Order**
 
 [fw1](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/FW1-Setup)
