@@ -39,3 +39,5 @@ dfs2 - 172.16.1.11 - Windows Server Core
 [mgmt2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/mgmt2-setup)
 
 [util](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/Util-Setup)
+
+[dfs1 & dfs2](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/wiki/dfs1-&-dfs2-setup)
