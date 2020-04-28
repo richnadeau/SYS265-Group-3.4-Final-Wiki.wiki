@@ -54,3 +54,9 @@ Use administrator powershell to run the script then your windows server should b
 Here is the [inventory.txt](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/inventory.txt)
 
 Here is a playbook for getting yum packages installed on remote servers - [yum.yml](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/yum.yml)
+
+#ansible-playbook -i inventory.txt roles/yum.yml --extra-vars "ansible_sudo_pass=(password)"
+
+Here is a playbook for getting apt packages installed on remote servers - [apt.yml](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/apt.yml)
+
+#ansible-playbook -i inventory.txt roles/apt.yml --extra-vars "ansible_sudo_pass=(password)"
