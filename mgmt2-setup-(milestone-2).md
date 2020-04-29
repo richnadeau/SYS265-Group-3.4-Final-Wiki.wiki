@@ -60,3 +60,11 @@ Here is a playbook for getting yum packages installed on remote servers - [yum.y
 Here is a playbook for getting apt packages installed on remote servers - [apt.yml](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/apt.yml)
 
 #ansible-playbook -i inventory.txt roles/apt.yml --extra-vars "ansible_sudo_pass=(password)"
+
+Here is a playbook for getting local Linux users created on multiple Linux machines - [localuser.yml](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/localuser.yml)
+
+#ansible-playbook -i inventory.txt roles/localuser.yml --extra-vars "ansible_sudo_pass=(password)"
+
+Finally, Here is a playbook for adding a domain admin to the sys.local domain - [domainuser.yml](https://github.com/richnadeau/SYS265-Group-3.4-Final-Wiki/blob/master/mgmt2/domainuser.yml)
+
+#ansible-playbook -i inventory.txt roles/domainuser.yml --ask-pass
